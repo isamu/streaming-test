@@ -11,7 +11,6 @@
   },
   "dependencies": {
     "@unhead/vue": "^3.5.5",
-    "core-js": "^3.51.0",
     "graphai": "https://github.com/receptron/graphai.git",
     "pinia": "^4.1.1",
     "vue": "^3.5.48",
