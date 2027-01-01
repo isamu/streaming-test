@@ -6,7 +6,7 @@
   "scripts": {
     "eslint": "eslint --fix ./src",
     "format": "prettier --write 'src/*.ts'",
-    "server": "ts-node src/express.ts",
+    "server": "tsx src/express.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
@@ -29,9 +29,8 @@
     "eslint-plugin-import": "^2.32.0",
     "globals": "^17.15.1",
     "prettier": "^3.10.3",
-    "ts-node": "^10.9.2",
     "tsc-alias": "^1.9.12",
-    "tsconfig-paths": "^4.2.0",
+    "tsx": "^4.23.18",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.77.0"
   },
